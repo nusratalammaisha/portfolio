@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio: Activities and Achievements</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FFF3F6;--b1:#FBD3DA;--b2:#E0CDE8;--card:#F8E9F2;--ink:#5A3A47;--soft:#9A6B7D;--pink:#F4A3B3;--line:#F6C3CE;--grad:linear-gradient(120deg,#F5C6D1,#DCCBEA);--bi:#5A2F40;--glow:#F5C2CC;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+:root[data-theme=dark]{--bg:#2B2326;--b1:#E3969F;--b2:#7E6D98;--card:#352B2F;--ink:#F3E6EA;--soft:#BBA5AD;--line:#4C3B42;--grad:linear-gradient(120deg,#E8A0B2,#BBA0D4);--bi:#3A2230;--glow:#C46A80;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:72px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 Lora,Georgia,serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.2}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px;flex-wrap:wrap}
+.brand{font:700 21px "Playfair Display",serif;text-decoration:none;color:var(--ink)}
+.nav nav{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
+.nav nav a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:500}.nav nav a:hover{color:var(--ink)}
+.tg{width:40px;height:40px;border-radius:50%;border:0;background:var(--grad);font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(244,163,179,.4)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 0 0,var(--glow) 0,transparent 55%),var(--bg);padding:88px 0 96px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,62px);font-weight:700}
+.role{font-size:clamp(18px,2.4vw,22px);color:var(--soft);margin:18px 0 28px;min-height:1.7em}
+.caret{display:inline-block;width:2px;height:1em;background:var(--pink);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(2) infinite}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;background:var(--grad);color:var(--bi);font:700 16px Lora,serif;text-decoration:none;border:0;cursor:pointer;box-shadow:0 8px 20px rgba(244,163,179,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.photo{width:min(330px,80vw);aspect-ratio:1;justify-self:center;border-radius:36px;background:var(--grad) center/cover;position:relative;display:grid;place-items:center;text-align:center;padding:20px;color:var(--soft);font-size:15px;cursor:pointer;box-shadow:0 18px 40px rgba(244,163,179,.35);animation:bob 6s ease-in-out infinite}
+.photo::after{content:"";position:absolute;inset:16px;border:2px solid rgba(255,255,255,.7);border-radius:24px;pointer-events:none}
+.fx{position:absolute;inset:0;pointer-events:none}
+.o{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.o1{width:300px;height:300px;background:#F5B8C6;right:6%;top:-40px}.o2{width:260px;height:260px;background:#D9C2EC;left:30%;bottom:-80px;animation-delay:-6s}
+.n{position:absolute;bottom:-40px;font-size:26px;opacity:0;animation:rise 12s linear infinite}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.2)}}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.8}100%{transform:translateY(-640px) translateX(40px) rotate(120deg);opacity:0}}
+@keyframes blink{50%{opacity:0}}@keyframes bob{50%{transform:translateY(-10px)}}
+.sec{padding:84px 0}.b1{background:var(--b1)}.b2{background:var(--b2)}
+h2{font-size:clamp(30px,4.4vw,42px);text-align:center;font-weight:700}
+h2::after{content:"";display:block;width:74px;height:4px;border-radius:2px;background:var(--pink);margin:14px auto 0}
+.sub{text-align:center;color:var(--soft);margin:18px auto 38px;max-width:60ch}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:26px;padding:26px 28px;box-shadow:0 10px 26px rgba(244,163,179,.2)}
+.card h3{font-size:21px;margin-bottom:10px}.card p{margin:0 0 10px}
+.two{display:grid;gap:22px;grid-template-columns:1.2fr 1fr}
+ul{margin:6px 0 0;padding-left:20px}li{margin-bottom:6px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.skills span{background:var(--card);border-radius:999px;padding:9px 20px;font:600 15px Lora,serif;box-shadow:0 5px 14px rgba(244,163,179,.28)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.chip{font:600 15px Lora,serif;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:8px 20px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--grad);color:var(--bi);border-color:transparent}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.act{border-top:7px solid var(--c);display:flex;flex-direction:column;transition:transform .25s}.act:hover{transform:translateY(-5px)}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;background:var(--c);color:#5A3A47;border-radius:999px;padding:2px 14px;margin-bottom:12px}
+.act h3{font-size:19px}.r{color:var(--soft);margin:4px 0 10px;font-style:italic}
+.det{display:none}.act.open .det{display:block}
+.more{align-self:flex-start;margin-top:auto;background:none;border:1.5px solid var(--pink);color:var(--ink);border-radius:999px;font:600 14px Lora,serif;padding:5px 18px;cursor:pointer}.more:hover{background:var(--grad)}
+.pj{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.pj .card{background:var(--card)}.pj .em{font-size:30px;display:block;margin-bottom:6px}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.st span{background:var(--bg);border-radius:999px;padding:3px 13px;font-size:14px;color:var(--soft)}.st b{color:var(--ink)}
+.ach{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.ach .card::before{display:block;font-size:30px;margin-bottom:4px}
+.ach .card:nth-child(1)::before{content:"🎓"}.ach .card:nth-child(2)::before{content:"🎶"}.ach .card:nth-child(3)::before{content:"💡"}.ach .card:nth-child(4)::before{content:"🏆"}.ach .card:nth-child(5)::before{content:"🌸"}
+.ach b{font-size:14px;color:var(--soft);font-weight:600}.ach .win{background:var(--grad)}
+.gal{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile{aspect-ratio:4/5;border-radius:26px;background:var(--grad) center/cover;border:1.5px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:end start;padding:16px;cursor:pointer;font-weight:600;transition:transform .3s;box-shadow:0 10px 24px rgba(244,163,179,.25)}
+.tile:hover{transform:translateY(-6px) rotate(-1deg)}.tile .ic{position:absolute;top:16px;right:18px;font-size:46px}.tile.filled .ic{display:none}.tile .cp{position:relative;background:rgba(255,255,255,.65);color:#5A3A47;border-radius:999px;padding:2px 14px;font-size:14px}
+.vinyl{position:absolute;right:22px;top:84px;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle,var(--pink) 0 14%,#4a3040 15% 100%);animation:spin 5s linear infinite}
+.vinyl::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 0 20%,rgba(255,255,255,.35) 25%,transparent 30% 70%,rgba(255,255,255,.35) 75%,transparent 80%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ct{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start}
+.ct .l{text-align:center;padding-top:8px}.ct a{color:var(--ink);font-weight:600}
+.f{display:grid;gap:16px}.f .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f input,.f textarea{width:100%;padding:15px 20px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:400 16px Lora,serif}
+.f textarea{min-height:140px;resize:vertical}.f .btn{text-align:center}
+footer{padding:0 0 48px;text-align:center;background:var(--bg)}
+.pill{display:inline-block;background:var(--b2);border:1.5px solid var(--pink);border-radius:26px;padding:16px 30px;color:#B25C78;font-weight:600}
+.pz{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:35;background:var(--card);color:var(--ink);border:1.5px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);padding:8px 16px;border-radius:999px;font:600 13px Lora,serif;cursor:pointer}
+:root[data-theme=dark] .sec:not(.b1):not(.b2),:root[data-theme=dark] footer{background:#241C1F}
+:root[data-theme=dark] .b1 h2,:root[data-theme=dark] .b1 .sub{color:#3A2230}:root[data-theme=dark] .b1 h2::after{background:#fff}
+:root[data-theme=dark] .b2 h2,:root[data-theme=dark] .b2 .sub{color:#fff}
+:root[data-theme=dark] #contact h2{color:#E59AAE}:root[data-theme=dark] .pill{color:#F0B3C4}
+:root[data-theme=dark] .o{opacity:.35}
+@media (max-width:760px){.hero .wrap,.two,.ct{grid-template-columns:1fr}.photo{order:-1}.f .r2{grid-template-columns:1fr}.vinyl{display:none}.hero{padding:48px 0 64px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.n{display:none}}
+
+body.editing{padding-bottom:120px}
+body.editing [contenteditable]{outline:2px dashed var(--pink);outline-offset:3px;border-radius:6px;cursor:text}
+body.editing [contenteditable]:focus{outline-style:solid;background:color-mix(in srgb,var(--pink) 16%,transparent)}
+body.editing .pz{display:none}body.editing .det{display:block}body.editing .tile:hover{transform:none}
+.ebar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;display:none;gap:8px;flex-wrap:wrap;justify-content:center;background:var(--card);border:1.5px solid var(--pink);border-radius:26px;padding:10px 14px;box-shadow:0 8px 28px rgba(0,0,0,.28);width:max-content;max-width:calc(100vw - 20px)}
+body.editing .ebar{display:flex}
+.ebar button,.mb-box button,.addb,.dl,.arow select{font:600 14px Lora,serif;border:1.5px solid var(--pink);background:none;color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer}
+.ebar .go,.mb-box .go{background:var(--grad);color:var(--bi);border-color:transparent}
+.arow{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-bottom:12px}.arow select{background:var(--c);color:#5A3A47;padding:4px 12px}
+#acts .addb{grid-column:1/-1;padding:22px;border-style:dashed;border-radius:26px}.gal .addb{aspect-ratio:4/5;border-style:dashed;border-radius:26px}
+.tile .del{display:none}.tile .ed{display:none}
+body.editing .tile .del{display:block;position:absolute;bottom:12px;right:12px;width:36px;height:36px;padding:0;border-radius:50%;background:rgba(255,255,255,.85);color:#5A3A47;border:0;font-size:15px;cursor:pointer;z-index:2}
+body.editing .tile .ed,body.editing .photo::before{display:block;position:absolute;top:14px;left:14px;background:rgba(255,255,255,.8);color:#5A3A47;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+body.editing .photo::before{content:"📷 Edit photo";top:26px;left:26px;z-index:1}
+.mod{position:fixed;inset:0;z-index:80;background:rgba(30,15,22,.62);display:flex;justify-content:center;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 14px calc(16px + env(safe-area-inset-bottom,0px))}
+.mod[hidden]{display:none}
+.mb-box{background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:26px;padding:20px;width:min(400px,100%);margin:auto;display:grid;gap:12px}
+.mb-box h3{font-size:20px;text-align:center}.mb-box canvas{width:100%;max-width:320px;justify-self:center;border-radius:20px;touch-action:none;cursor:grab;background:#000}
+.mb-box label{display:grid;grid-template-columns:92px 1fr;align-items:center;font-size:14px;color:var(--soft)}.mb-box input[type=range]{width:100%;accent-color:var(--pink)}
+.mb-box .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.mb-box .hint{margin:0;text-align:center;font-size:13px;color:var(--soft)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:90;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:18px;font:600 14px/1.4 Lora,serif;max-width:90vw;text-align:center;display:none}
+[hidden]{display:none!important}
+.connect{text-align:center;margin-top:56px}.connect h3{font-size:clamp(24px,3.6vw,32px)}.connect .cs{margin:8px 0 20px;color:var(--soft)}
+.sc{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.sc a{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:var(--grad);color:var(--bi);font:700 15px Lora,serif;text-decoration:none;box-shadow:0 8px 20px rgba(244,163,179,.35);transition:transform .2s}
+.sc a:hover{transform:translateY(-2px)}.sc svg{width:22px;height:22px;fill:currentColor}
+.sc a.empty{background:none;border:1.5px dashed var(--pink);color:var(--ink);box-shadow:none;cursor:pointer}
+.hint-s{display:none;font-size:14px;color:var(--soft);margin:14px 0 0}body.editing .hint-s{display:block}
+.pimg{aspect-ratio:16/9;border-radius:18px;background:var(--grad) center/cover;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--soft);font-size:14px;font-weight:600;cursor:pointer;margin-bottom:16px;position:relative}
+.pimg.filled span{display:none}
+body.editing .pimg::after{content:"📷 Edit picture";position:absolute;top:10px;left:10px;background:rgba(255,255,255,.8);color:#5A3A47;border-radius:999px;padding:2px 12px;font-size:13px}
+.gal:not(.open) .xtra{display:none}body.editing .gal:not(.open) .xtra{display:grid}
+.gal .gm{grid-column:1/-1;justify-self:center;margin-top:4px;color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand nm" href="#home">Your Name</a>
+<nav><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#art">Art</a><a href="#music">Music</a><a href="#photography">Photography</a><a href="#contact">Contact</a><button class="tg" id="tg" type="button" aria-label="Switch light or dark mode">🌙</button></nav></div></header>
+
+<div class="hero" id="home"><div class="fx" aria-hidden="true"><i class="o o1"></i><i class="o o2"></i>
+<span class="n" style="left:8%;animation-delay:0s">🌸</span><span class="n" style="left:24%;animation-delay:3s">✿</span><span class="n" style="left:42%;animation-delay:6s">🌷</span><span class="n" style="left:60%;animation-delay:1.5s">❀</span><span class="n" style="left:78%;animation-delay:4.5s">🌸</span><span class="n" style="left:92%;animation-delay:8s">✿</span></div>
+<div class="wrap"><div><h1>Hi there, I’m <span class="nm">Your Name</span></h1>
+<p class="role"><span id="tw">Founder, programmer, and classical musician</span><i class="caret"></i></p>
+<a class="btn" href="#work">Explore my work</a></div>
+<div class="photo" id="hp" tabindex="0" role="button" aria-label="Add your photo" data-ph data-id="hp">Tap to add your photo</div></div></div>
+
+<section class="sec" id="about"><div class="wrap"><h2>About me</h2><p class="sub">Education, music, and community service, built side by side.</p>
+<div class="two"><div class="card"><h3>🌻 Who I am</h3>
+<p>I build free tools and programs so students and small businesses in Bangladesh can reach Olympiad training, SAT and IELTS prep, digital safety, and capital.</p>
+<p>I also train in classical vocals and guitar, perform on national stages, and play charity concerts for cancer patients. My creative mediums are classical vocals, guitar, and photography.</p></div>
+<div class="card"><h3>🎓 Qualifications</h3><ul>
+<li>National Talentpool Scholarship, Top 0.1%</li>
+<li>4-Year National Diploma, Classical Vocal (First Class Distinction)</li>
+<li>4-Year National Diploma, Guitar</li>
+<li>Cybersecurity training, Janos Sofsys Engineering (8 weeks)</li>
+<li>Advanced courses: Higher Math, Physics, Chemistry, Biology, English, Bangla, ICT</li></ul></div></div>
+<div class="skills"><span>📐 Math Olympiad</span><span>💻 Code</span><span>🔐 Cybersecurity</span><span>🎤 Classical vocals</span><span>🎸 Guitar</span><span>📷 Photography</span><span>🌱 Health education</span><span>🤝 Mutual aid</span></div></div></section>
+
+<section class="sec b1" id="work"><div class="wrap"><h2>Selected work</h2><p class="sub">Filter by area, then press “+ More” to read the full story.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter activities"></div><div class="grid" id="acts"></div></div></section>
+
+<section class="sec b2" id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">Three projects where I turned an idea into something people use.</p>
+<div class="pj">
+<div class="card"><div class="pimg" tabindex="0" role="button" aria-label="Add project picture" data-ph data-id="pj0"><span>🖼️ Add picture</span></div><span class="em">📐</span><h3>Alor Pathshala</h3><p>A free grassroots Math Olympiad program and night school for low-income students. Led 40+ sessions across 4 topics and grew a 30+ peer night school.</p><p>Many of these students had no access to Olympiad coaching. Alor Pathshala gave them structured lessons, practice, and peers to learn with, and some went on to qualify at regional and national level.</p><div class="st"><span><b>70+</b> students</span><span><b>15+</b> qualifiers</span><span><b>40+</b> free sessions</span><span><b>4</b> topics</span></div></div>
+<div class="card"><div class="pimg" tabindex="0" role="button" aria-label="Add project picture" data-ph data-id="pj1"><span>🖼️ Add picture</span></div><span class="em">🌍</span><h3>BeyondBorders</h3><p>A free SAT, IELTS, and US college search hub, co-launched and developed to give students everywhere the same admissions information.</p><p>Instead of paying for prep books and consultants, students can practice on 40+ free sets and compare 350+ colleges in one place. Users now come from more than 15 countries.</p><div class="st"><span><b>40+</b> practice sets</span><span><b>350+</b> colleges</span><span><b>6K+</b> users</span><span><b>15+</b> countries</span></div></div>
+<div class="card"><div class="pimg" tabindex="0" role="button" aria-label="Add project picture" data-ph data-id="pj2"><span>🖼️ Add picture</span></div><span class="em">🧵</span><h3>Shomobay Upcycling</h3><p>Partnered with women and tailors to turn street textile waste into bags, pads, and quilts. Winner of the National Feminist Green Action Award.</p><p>The project keeps waste out of the streets, gives women and tailors steady work, and puts useful products like pads and quilts in the hands of people who need them. It also led to 72 health sessions with SAJIDA.</p><div class="st"><span><b>130+</b> women and tailors</span><span><b>72</b> health sessions</span><span><b>400</b> girls reached</span><span><b>9</b> school sites</span></div></div>
+</div></div></section>
+
+<section class="sec" id="achievements"><div class="wrap"><h2>Achievements</h2><p class="sub">National and regional recognition.</p><div class="ach">
+<div class="card"><b>National, Top 0.1%</b><h3>National Talentpool Scholarship</h3><p>National 10 Merit Award, Bangladesh Education Board.</p></div>
+<div class="card"><b>National, grades 9 to 12</b><h3>First Class Distinction, 4-Year National Diploma</h3><p>Classical Vocal and Classical and Spanish Guitar.</p></div>
+<div class="card"><b>National, 2025</b><h3>3rd place, BD ICT &amp; Innovation Awards</h3><p>Inclusions and Community Services section.</p></div>
+<div class="card win"><b>National, winner</b><h3>Feminist Green Action Award</h3><p>Won while representing Shomobay Upcycling.</p></div>
+<div class="card"><b>Regional, grade 12</b><h3>Finalist, Technovation ’23 National Tech &amp; AI Festival</h3><p>St. Joseph Higher Secondary School, Dhaka.</p></div></div></div></section>
+
+<section class="sec b1" id="art"><div class="wrap"><h2>Art work</h2><p class="sub">Sketches, paintings, and handmade pieces.</p><div class="gal" data-g="art"></div></div></section>
+<section class="sec b2" id="music" style="position:relative"><div class="vinyl" aria-hidden="true"></div><div class="wrap"><h2>Music memories</h2><p class="sub">Stages, studios, and charity concerts that I will always remember.</p><div class="gal" data-g="music"></div></div></section>
+<section class="sec" id="photography"><div class="wrap"><h2>Photography</h2><p class="sub">Portraits, streets, and the small businesses I photographed for free.</p><div class="gal" data-g="photo"></div></div></section>
+
+<section class="sec" id="contact"><div class="wrap"><h2>Let’s create together</h2><p class="sub">Open to collaborations, mentoring, and new projects.</p>
+<div class="ct"><div class="l"><p>Drop a message to brighten my day 🌷</p><p><b>Email:</b> <a id="em" href="mailto:your.email@example.com">your.email@example.com</a></p><p><b>Based in:</b> Bangladesh</p></div>
+<div class="f"><div class="r2"><input id="fn" placeholder="Your name" aria-label="Your name"><input id="fe" placeholder="Your email" aria-label="Your email"></div><textarea id="fm" placeholder="Your message" aria-label="Your message"></textarea><a class="btn" id="send" href="mailto:your.email@example.com">Send my message</a></div></div><div class="connect" id="soc"><h3>Let’s connect 🌸</h3><p class="cs">Find me on social media.</p><div class="sc"><a data-s="fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg><span>Facebook</span></a><a data-s="ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 2.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.6 5.9a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg><span>Instagram</span></a></div><p class="hint-s">Tap a button to add or change its link.</p></div></div></section>
+<footer><span class="pill">🌻 Made with care by <span class="nm">Your Name</span> | © 2026</span></footer>
+<button class="pz" id="pz" type="button">✏️ Edit page</button>
+<div class="ebar" id="ebar" role="toolbar" aria-label="Editing tools"><button class="go" id="edone" type="button">✓ Done</button><button id="ebk" type="button">⤓ Backup</button><button id="ers" type="button">⤒ Restore</button><button id="erst" type="button">↺ Reset all</button></div>
+<div class="mod" id="mod" hidden role="dialog" aria-modal="true" aria-label="Photo editor"><div class="mb-box"><h3>Edit photo</h3><canvas id="pc"></canvas><p class="hint">Drag the photo to reposition it. Scroll or use the slider to zoom.</p>
+<label>Zoom<input type="range" id="rz" min="1" max="4" step="0.01" value="1"></label><label>Brightness<input type="range" id="rb" min="60" max="140" value="100"></label><label>Contrast<input type="range" id="rc" min="60" max="140" value="100"></label><label>Color<input type="range" id="rs" min="0" max="200" value="100"></label>
+<div class="row"><button id="rl" type="button">⟲ Rotate</button><button id="rr" type="button">⟳ Rotate</button><button id="rf" type="button">⇋ Flip</button><button id="rch" type="button">Choose photo</button><button id="rrs" type="button">Reset</button></div>
+<div class="row"><button id="rdel" type="button">Remove</button><button id="rcancel" type="button">Cancel</button><button class="go" id="rsave" type="button">Save</button></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var A=[
+["Academic","Alor Pathshala: Grassroots Math & Night School","Founder & Lead Mentor","Led 40+ free Math Olympiad sessions for 70+ low-income students across 4 topics, producing 15+ regional and national qualifiers and a 30+ peer night school."],
+["Academic","BeyondBorders: Free SAT, IELTS & US College Search Hub","Co-Founder & Developer","Co-launched a free SAT and IELTS prep and US admissions hub with 40+ practice sets and 350+ searchable colleges, reaching 6K+ users in 15+ countries."],
+["Technology","VNSC × North South University RDS","Secretary, VNSC Science Club","Partnered with the NSU dev team on the RDS portal (7K+ users); evaluated 50+ AI security test runs and drafted 12+ UI mockups."],
+["Technology","Janos Sofsys Engineering & Cyber Teens Bangladesh","Cybersecurity Intern & Digital Safety Educator","Trained in cybersecurity for 8 weeks; created 6+ phishing simulations and 10+ safety guides over 3 years for 500+ youth."],
+["Music","BTV, Shilpakala Academy & Cultural Affairs Ministry","Vocalist, Classical Guitarist & Stage Performer","14+ years of training for two separate 4-year diplomas (Nazrul Geeti and guitar); 18+ national shows and 18 theatre plays."],
+["Music","Bangladesh Cancer Foundation concerts","Performing Musician & Charity Concert Collaborator","Played 4 charity concerts with leading bands AvoidRafa and Chirkutt, raising 24 lakh taka for 15+ cancer patients."],
+["Service","Manobotar Deyal & Shomobay Upcycling","Co-Builder & Lead","Worked with 130+ women and tailors to turn street textile waste into bags, pads, and quilts, building shared resilience and dignified access to charity."],
+["Service","SAJIDA Foundation","Peer Health Educator & Menstrual Hygiene Advocate","Ran 72 sessions for 400 girls across 9 remote school sites, reducing stigma, leading PCOS awareness, and supplying Shomobay pads."],
+["Art","Micro-Enterprise Digital Portfolio Project","Photographer & Visual Storyteller","Helped 20+ women-led and low-income businesses unlock capital with free shoots and digital portfolios, driving 28K Facebook reach and 18 investors."],
+["Family","Early Learning Game App","Developer","Designed and coded a Bangla-friendly Tic-Tac-Toe app with 20+ counting and literacy levels, guiding 3 younger cousins across 45+ study sessions."]];
+var S=["A free Math Olympiad program and night school that opens advanced learning to low-income students across Bangladesh.","A free hub for SAT and IELTS preparation and US college search, built for students everywhere.","Working with university developers to test and design a portal that serves more than 7,000 users.","Learning cybersecurity hands-on, then teaching hundreds of young people how to stay safe online.","Fourteen years of classical vocal and guitar training, now shared on national television and stage.","Playing alongside leading bands to raise money for cancer patients through charity concerts in Bangladesh.","Turning discarded street textile waste into useful products, working side by side with women and tailors.","Teaching girls in remote schools about menstrual health, breaking stigma and spreading PCOS awareness.","Free photo shoots and digital portfolios that help small, women-led businesses get noticed and funded.","A Bangla-friendly learning game I coded to help my younger cousins practice counting and reading."];
+var L=["I started Alor Pathshala because talent is spread evenly but coaching is not. I planned each session, chose the topics, and mentored students one on one, then trained older peers to help run the night school.","I worked on both the idea and the code. The goal was simple: a student in a small town should see the same practice material and college information as one with expensive coaching.","My role covered coordination as club secretary and hands-on testing. Checking AI security runs and sketching interface mockups showed me how a real product is made safer and easier to use.","Alongside the training, I wrote phishing simulations and safety guides in plain language, so students and families could spot scams before they caused harm.","Both diplomas required years of regular practice, exams, and performance. The training also took me onto stages, television, and 18 theatre plays, where I learned discipline and how to work with a team.","Music became a way to give back. These concerts brought musicians and audiences together, and the funds raised went directly toward cancer patients and their care.","The work began with a simple question: why is this fabric thrown away? Working with women and tailors, we designed products that are useful, affordable, and made with dignity.","I trained as a peer educator, so the sessions felt like a conversation between friends. We covered hygiene and PCOS, and handed out pads made by Shomobay, which connected both projects.","Many small businesses have good products but no polished online presence. I used photography to show their work, and the portfolios helped them reach new customers and investors.","I designed the levels around what my cousins found hard, using Bangla prompts they already knew. Watching them improve over many study sessions was the best test of the app."];
+var C={Academic:"#BFE6DC",Technology:"#CFCBFA",Music:"#F9BCD0",Service:"#FBE0A8",Art:"#FFC9B8",Family:"#E3CCF2"};
+var LS=null;try{LS=window.localStorage}catch(x){}
+function ld(k,d){try{var v=LS.getItem(k);return v?JSON.parse(v):d}catch(x){return d}}
+function sv(k,v){try{LS.setItem(k,JSON.stringify(v));return true}catch(x){return false}}
+var $=function(i){return document.getElementById(i)},ED=false,tmr;
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(tmr);tmr=setTimeout(function(){t.style.display="none"},3800)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function san(h){var d=document.createElement("template");d.innerHTML=h;[].forEach.call(d.content.querySelectorAll("*"),function(e){var ok=e.tagName==="B"||(e.tagName==="SPAN"&&e.className==="nm");if(!ok){e.replaceWith.apply(e,[].slice.call(e.childNodes))}else{[].slice.call(e.attributes).forEach(function(a){if(a.name!=="class")e.removeAttribute(a.name)})}});return d.innerHTML}
+var ES=".sec h2,.sec .sub,.card:not(.act) h3,.card:not(.act) p,.card:not(.act) li,.ach b,.st span,.skills span,.ct .l p:nth-child(1),.ct .l p:nth-child(3),.pill,.hero h1";
+var NODES=[].slice.call(document.querySelectorAll(ES)),TX=ld("pf4_txt",{});
+NODES.forEach(function(n,i){if(typeof TX[i]==="string")n.innerHTML=san(TX[i])});
+var sa=ld("pf4_acts",null);if(sa&&sa.A&&sa.S&&sa.L){A=sa.A;S=sa.S;L=sa.L}
+function saveA(){sv("pf4_acts",{A:A,S:S,L:L})}
+var cats=["All"].concat(Object.keys(C)),cur="All",chips=$("chips"),acts=$("acts");
+function ce(f){return ED?' contenteditable="true" data-f="'+f+'"':''}
+function draw(){chips.innerHTML="";
+cats.forEach(function(c){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=c;b.setAttribute("aria-pressed",String(c===cur));b.onclick=function(){cur=c;draw()};chips.appendChild(b)});
+var opts=Object.keys(C);
+acts.innerHTML=A.map(function(a,i){return[a,i]}).filter(function(p){return cur==="All"||p[0][0]===cur}).map(function(p){var a=p[0],i=p[1];
+return '<article class="card act" data-i="'+i+'" style="--c:'+C[a[0]]+'">'+(ED?'<div class="arow"><select aria-label="Category">'+opts.map(function(k){return '<option'+(k===a[0]?' selected':'')+'>'+k+'</option>'}).join("")+'</select><button type="button" class="dl">🗑 Delete</button></div>':'<span class="tag">'+a[0]+'</span>')+'<h3'+ce("t")+'>'+esc(a[1])+'</h3><div class="r"'+ce("r")+'>'+esc(a[2])+'</div><p'+ce("s")+'>'+esc(S[i])+'</p><div class="det"><p'+ce("d")+'>'+esc(a[3])+'</p><p'+ce("l")+'>'+esc(L[i])+'</p></div>'+(ED?'':'<button class="more" type="button" aria-expanded="false">+ More</button>')+'</article>'}).join("")+(ED?'<button type="button" class="addb" id="adda">＋ Add an activity</button>':'')}
+acts.addEventListener("click",function(e){var b=e.target.closest(".more");if(b){var o=b.closest(".act").classList.toggle("open");b.textContent=o?"− Less":"+ More";b.setAttribute("aria-expanded",String(o));return}
+if(!ED)return;
+if(e.target.id==="adda"){A.push([cur==="All"?"Academic":cur,"New activity","Your role","Details with numbers or results."]);S.push("A one-line summary.");L.push("Tell the story: what you did and what it meant to you.");saveA();draw();return}
+var d=e.target.closest(".dl");if(d&&confirm("Delete this activity?")){var i=+d.closest(".act").dataset.i;A.splice(i,1);S.splice(i,1);L.splice(i,1);saveA();draw()}});
+acts.addEventListener("change",function(e){if(e.target.tagName==="SELECT"){var i=+e.target.closest(".act").dataset.i;A[i][0]=e.target.value;saveA();draw()}});
+acts.addEventListener("input",function(e){var f=e.target.dataset&&e.target.dataset.f;if(!f)return;var i=+e.target.closest(".act").dataset.i,v=e.target.textContent;if(f==="t")A[i][1]=v;else if(f==="r")A[i][2]=v;else if(f==="d")A[i][3]=v;else if(f==="s")S[i]=v;else L[i]=v;saveA()});
+var G0={art:[["🎨","Sketchbook"],["🖌️","Painting"],["✏️","Digital art"],["🧵","Handmade craft"],["🌸","Floral study"],["🖍️","Colour sketches"],["🪡","Textile work"],["🎭","Mixed media"]],music:[["🎤","Stage performance"],["🎸","Charity concert"],["🎼","Studio session"],["📺","National TV performance"],["🎹","Rehearsal"],["🎶","Classical night"],["👥","With the band"],["🕯️","Backstage"]],photo:[["📷","Portraits"],["🌆","Street"],["🛍️","Product shoots"],["🌿","Nature"],["👩‍🍳","Women entrepreneurs"],["🍽️","Street food"],["🏞️","Landscapes"],["🎉","Events"]]};
+var GS=ld("pf4_gal",null);if(!GS){GS={};var gn=0;Object.keys(G0).forEach(function(k){GS[k]=G0[k].map(function(c,j){return{id:j<4?k+(gn++):"x"+k+j,e:c[0],c:c[1]}})})}
+var IMG={};(GS.music||[]).forEach(function(c){if(c.c==="On television")c.c="National TV performance"});function gi(id){if(!(id in IMG))IMG[id]=ld("pf4_img_"+id,null);return IMG[id]}
+function PH(){return[].slice.call(document.querySelectorAll("[data-ph]"))}
+var OK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/;
+function setPh(el,u){if(typeof u!=="string"||!OK.test(u))return;el.style.backgroundImage='url("'+u+'")';if(el.dataset.id==="hp")el.textContent="";else el.classList.add("filled")}
+function clrPh(el){el.style.backgroundImage="";if(el.dataset.id==="hp")el.textContent="Tap to add your photo";else el.classList.remove("filled")}
+function applyAll(){PH().forEach(function(el){var m=gi(el.dataset.id);if(m&&m.r)setPh(el,m.r);else clrPh(el)})}
+function drawGal(){[].forEach.call(document.querySelectorAll("[data-g]"),function(g){var k=g.getAttribute("data-g"),op=g.classList.contains("open");
+g.innerHTML=GS[k].map(function(c,j){return '<div class="tile'+(j>3?' xtra':'')+'" tabindex="0" role="button" aria-label="Photo: '+esc(c.c)+'" data-ph data-id="'+c.id+'"><span class="ic">'+c.e+'</span><span class="cp"'+(ED?' contenteditable="true" data-f="c"':'')+'>'+esc(c.c)+'</span>'+(ED?'<button type="button" class="del" aria-label="Delete photo tile">✕</button><span class="ed">📷 Edit photo</span>':'')+'</div>'}).join("")+(ED?'<button type="button" class="addb" data-add="'+k+'">＋ Add photo</button>':(GS[k].length>4?'<button type="button" class="more gm" data-more>'+(op?"− Less":"+ More")+'</button>':''))});applyAll()}
+draw();drawGal();
+/* ---- photo editor ---- */
+var inp=document.createElement("input");inp.type="file";inp.accept="image/*";
+var E=null,mod=$("mod"),pc=$("pc"),P0={z:1,x:0,y:0,r:0,f:0,b:1,c:1,s:1};
+function loadO(u,cb){var im=new Image();im.onload=function(){E.img=im;E.o=u;cb()};im.src=u}
+function pick(){inp.click()}
+function openEd(t){var id=t.dataset.id,m=gi(id);E={t:t,id:id,img:null,o:null,p:Object.assign({},P0),asp:id==="hp"?1:id.indexOf("pj")===0?16/9:.8};
+if(m&&m.o){E.p=Object.assign({},P0,m.p);loadO(m.o,show)}else if(m&&m.r){loadO(m.r,show)}else pick()}
+inp.onchange=function(){var f=inp.files[0];inp.value="";if(!f||!E)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,1000/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);E.p=Object.assign({},P0);loadO(c.toDataURL("image/jpeg",.82),show)};im.src=r.result};r.readAsDataURL(f)};
+function sync(){var p=E.p;$("rz").value=p.z;$("rb").value=p.b*100;$("rc").value=p.c*100;$("rs").value=p.s*100}
+function show(){mod.hidden=false;sync();draw2()}
+function closeEd(){mod.hidden=true;E=null}
+function fx(x,w,h,b,c,s){if(b===1&&c===1&&s===1)return;var d=x.getImageData(0,0,w,h),a=d.data;for(var i=0;i<a.length;i+=4){var r=a[i]*b,g=a[i+1]*b,bl=a[i+2]*b,l=.299*r+.587*g+.114*bl;r=l+(r-l)*s;g=l+(g-l)*s;bl=l+(bl-l)*s;a[i]=(r-128)*c+128;a[i+1]=(g-128)*c+128;a[i+2]=(bl-128)*c+128}x.putImageData(d,0,0)}
+function paint(cv,w,h){cv.width=w;cv.height=h;var x=cv.getContext("2d"),p=E.p,im=E.img,q=p.r%2,iw=q?im.height:im.width,ih=q?im.width:im.height,s=Math.max(w/iw,h/ih)*p.z,mx=Math.max(0,(iw*s-w)/2/w),my=Math.max(0,(ih*s-h)/2/h);
+p.x=Math.max(-mx,Math.min(mx,p.x));p.y=Math.max(-my,Math.min(my,p.y));x.fillStyle="#000";x.fillRect(0,0,w,h);x.save();x.translate(w/2+p.x*w,h/2+p.y*h);x.rotate(p.r*Math.PI/2);if(p.f)x.scale(-1,1);x.scale(s,s);x.drawImage(im,-im.width/2,-im.height/2);x.restore();fx(x,w,h,p.b,p.c,p.s)}
+function draw2(){if(E&&E.img)paint(pc,320,Math.round(320/E.asp))}
+["rz","rb","rc","rs"].forEach(function(i){$(i).oninput=function(){if(!E)return;var v=+this.value;if(i==="rz")E.p.z=v;else if(i==="rb")E.p.b=v/100;else if(i==="rc")E.p.c=v/100;else E.p.s=v/100;draw2()}});
+var dr=null;pc.onpointerdown=function(e){dr=[e.clientX,e.clientY];pc.setPointerCapture(e.pointerId)};
+pc.onpointermove=function(e){if(!dr||!E)return;var r=pc.getBoundingClientRect();E.p.x+=(e.clientX-dr[0])/r.width;E.p.y+=(e.clientY-dr[1])/r.height;dr=[e.clientX,e.clientY];draw2()};
+pc.onpointerup=pc.onpointercancel=function(){dr=null};
+pc.onwheel=function(e){if(!E)return;e.preventDefault();E.p.z=Math.max(1,Math.min(4,E.p.z-e.deltaY/500));$("rz").value=E.p.z;draw2()};
+$("rl").onclick=function(){E.p.r=(E.p.r+3)%4;draw2()};$("rr").onclick=function(){E.p.r=(E.p.r+1)%4;draw2()};$("rf").onclick=function(){E.p.f=E.p.f?0:1;draw2()};
+$("rch").onclick=pick;$("rrs").onclick=function(){E.p=Object.assign({},P0);sync();draw2()};$("rcancel").onclick=closeEd;
+$("rdel").onclick=function(){if(!confirm("Remove this photo?"))return;try{LS.removeItem("pf4_img_"+E.id)}catch(x){}delete IMG[E.id];applyAll();closeEd()};
+$("rsave").onclick=function(){if(!E||!E.img)return;var w=700,c=document.createElement("canvas");paint(c,w,Math.round(w/E.asp));var m={o:E.o,r:c.toDataURL("image/jpeg",.82),p:E.p};IMG[E.id]=m;
+if(!sv("pf4_img_"+E.id,m)){m.o=null;if(!sv("pf4_img_"+E.id,m))toast("Storage is full, so this photo will not be kept after you close the page.")}applyAll();closeEd()};
+/* ---- edit mode ---- */
+var caret=document.querySelector(".caret");
+function setED(on){ED=on;document.body.classList.toggle("editing",on);
+NODES.forEach(function(n){if(on)n.setAttribute("contenteditable","true");else n.removeAttribute("contenteditable")});
+var em=$("em");if(on){em.setAttribute("contenteditable","true");tw.setAttribute("contenteditable","true");if(!RS)tw.textContent=DEF}else{em.removeAttribute("contenteditable");tw.removeAttribute("contenteditable");var r=ld("pf4_role",null);RS=typeof r==="string"&&r.trim()!=="";if(RS)tw.textContent=r}
+caret.style.display=(on||RS)?"none":"";draw();drawGal();socDraw()}
+function hit(t){if(ED||!(gi(t.dataset.id)||{}).r)openEd(t)}
+document.addEventListener("click",function(e){var a=e.target.closest("a");if(ED&&a&&a.id==="em")e.preventDefault();
+var mb=e.target.closest("[data-more]");if(mb){var o=mb.parentNode.classList.toggle("open");mb.textContent=o?"− Less":"+ More";return}
+var ad=e.target.closest("[data-add]");if(ad){var k=ad.getAttribute("data-add"),id="n"+Date.now();GS[k].push({id:id,e:"🖼️",c:"New photo"});sv("pf4_gal",GS);drawGal();var ts=document.querySelectorAll('[data-id="'+id+'"]');if(ts[0])openEd(ts[0]);return}
+var t=e.target.closest("[data-ph]");if(!t)return;
+if(e.target.closest(".del")){if(confirm("Delete this photo tile?")){var g=t.parentNode.getAttribute("data-g");GS[g]=GS[g].filter(function(c){return c.id!==t.dataset.id});sv("pf4_gal",GS);try{LS.removeItem("pf4_img_"+t.dataset.id)}catch(x){}delete IMG[t.dataset.id];drawGal()}return}
+if(ED&&e.target.closest(".cp"))return;hit(t)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mod.hidden){closeEd();return}
+if(ED&&e.key==="Enter"&&e.target.isContentEditable){e.preventDefault();e.target.blur();return}
+if((e.key==="Enter"||e.key===" ")&&e.target.hasAttribute&&e.target.hasAttribute("data-ph")){e.preventDefault();hit(e.target)}});
+document.addEventListener("paste",function(e){if(ED&&e.target.isContentEditable){e.preventDefault();document.execCommand("insertText",false,((e.clipboardData||window.clipboardData).getData("text/plain")||"").replace(/\s+/g," "))}});
+document.addEventListener("input",function(e){var t=e.target;
+var i=NODES.indexOf(t);if(i>-1){TX[i]=san(t.innerHTML);sv("pf4_txt",TX);var nm=t.querySelector(".nm");if(nm){setName(nm.textContent,t);try{LS.setItem("pf3_name",nm.textContent)}catch(x){}}}
+else if(t===tw)sv("pf4_role",tw.textContent);
+else if(t.matches&&t.matches(".cp[data-f]")){var tile=t.closest(".tile"),g=tile.parentNode.getAttribute("data-g");GS[g].forEach(function(c){if(c.id===tile.dataset.id)c.c=t.textContent});sv("pf4_gal",GS)}});
+document.addEventListener("focusout",function(e){var em=$("em");if(e.target===em&&ED){var m=em.textContent.trim();if(m){setMail(m);try{LS.setItem("pf3_mail",m)}catch(x){}}}});
+$("pz").onclick=function(){setED(true);toast("Tap any dashed text to edit it. Tap a photo to crop, zoom or adjust it.")};
+$("edone").onclick=function(){setED(false);toast("Saved on this device.")};
+$("ebk").onclick=function(){var o={};try{for(var i=0;i<LS.length;i++){var k=LS.key(i);if(k.indexOf("pf")===0)o[k]=LS.getItem(k)}}catch(x){}var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:"application/json"}));a.download="portfolio-backup.json";document.body.appendChild(a);a.click();a.remove()};
+var rin=document.createElement("input");rin.type="file";rin.accept="application/json,.json";
+$("ers").onclick=function(){rin.click()};
+rin.onchange=function(){var f=rin.files[0];rin.value="";if(!f)return;var r=new FileReader();r.onload=function(){try{var o=JSON.parse(r.result);Object.keys(o).forEach(function(k){if(/^pf[34]_/.test(k)&&typeof o[k]==="string")LS.setItem(k,o[k])});location.reload()}catch(x){toast("That backup file could not be read.")}};r.readAsText(f)};
+$("erst").onclick=function(){if(!confirm("Reset all text and photos back to the original?"))return;try{Object.keys(LS).forEach(function(k){if(/^pf[34]_/.test(k)&&k!=="pf3_theme")LS.removeItem(k)})}catch(x){}location.reload()};
+var calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var tw=$("tw"),DEF=tw.textContent,RS=false,rl0=ld("pf4_role",null);if(typeof rl0==="string"&&rl0.trim()){tw.textContent=rl0;RS=true;caret.style.display="none"}
+if(!calm){var W=["Founder","Programmer","Classical musician","Photographer","Community builder"],wi=0,ci=0,dl=false;(function t(){if(ED||RS){setTimeout(t,400);return}var w=W[wi];ci+=dl?-1:1;tw.textContent=w.slice(0,ci);var d=dl?45:90;if(!dl&&ci===w.length){dl=true;d=1400}else if(dl&&ci===0){dl=false;wi=(wi+1)%W.length;d=300}setTimeout(t,d)})()}
+function setName(n,skip){[].forEach.call(document.querySelectorAll(".nm"),function(e){if(!skip||!skip.contains(e))e.textContent=n});document.title=n+" | Portfolio"}
+function mailUp(){var m=document.getElementById("em").textContent,n=document.getElementById("fn").value,e=document.getElementById("fe").value,b=document.getElementById("fm").value;document.getElementById("send").href="mailto:"+m+"?subject="+encodeURIComponent("Message from "+(n||"your portfolio"))+"&body="+encodeURIComponent(b+"\n\n"+n+" "+e)}
+function setMail(m){var a=document.getElementById("em");a.textContent=m;a.href="mailto:"+m;mailUp()}
+["fn","fe","fm"].forEach(function(i){document.getElementById(i).addEventListener("input",mailUp)});
+var root=document.documentElement,tb=document.getElementById("tg");
+function theme(t){root.setAttribute("data-theme",t);tb.textContent=t==="dark"?"☀️":"🌙";try{localStorage.setItem("pf3_theme",t)}catch(x){}}
+var st=null;try{st=localStorage.getItem("pf3_theme")}catch(x){}
+theme(st||"dark");
+tb.onclick=function(){theme(root.getAttribute("data-theme")==="dark"?"light":"dark")};
+try{var n=LS.getItem("pf3_name"),m=LS.getItem("pf3_mail");if(n)setName(n);if(m)setMail(m)}catch(x){}
+var SOC=Object.assign({fb:"https://www.facebook.com/share/1E5CLp1sc7/",ig:"https://www.instagram.com/nusrat.alam.maisha?bqrl=aDQ1NTI4bWViNDls"},ld("pf4_soc",{})),sb=$("soc");
+function fixU(u){u=(u||"").trim();if(!u)return"";if(!/^https?:\/\//i.test(u))u="https://"+u;return/^https?:\/\/[^\s]+$/i.test(u)?u:""}
+function socDraw(){var any=false;[].forEach.call(sb.querySelectorAll("a[data-s]"),function(a){var u=fixU(SOC[a.dataset.s]);if(u){any=true;a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.classList.remove("empty")}else{a.removeAttribute("href");a.classList.add("empty")}});sb.hidden=false}
+document.addEventListener("click",function(e){var s=e.target.closest("[data-s]");if(!s||(!ED&&s.getAttribute("href")))return;e.preventDefault();var u=prompt("Paste your "+s.textContent.trim()+" link:",SOC[s.dataset.s]||"");if(u===null)return;var f=fixU(u);if(u.trim()&&!f){toast("That link does not look right.");return}SOC[s.dataset.s]=f;sv("pf4_soc",SOC);socDraw()});
+socDraw();
+</script>
+</body>
+</html>
